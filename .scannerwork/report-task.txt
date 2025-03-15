@@ -1,0 +1,7 @@
+organization=aih-a3
+projectKey=aih-a3_authentication
+serverUrl=https://sonarcloud.io
+serverVersion=8.0.0.60731
+dashboardUrl=https://sonarcloud.io/dashboard?id=aih-a3_authentication
+ceTaskId=AZWVq022BWqG58Ws9QQQ
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZWVq022BWqG58Ws9QQQ
